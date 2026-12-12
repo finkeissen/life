@@ -1,0 +1,13 @@
+# LIFE Art Framework
+
+> Architectural art projects about life — observing the
+> self-reflecting pipeline (intuition). Grounded in the research
+> program, yet formally independent.
+
+Machine notes: application/art layer; formally not bound by the
+epistemic constraints, but structurally grounded in them. Related
+repositories: research-program (grounding), invest (action layer).
+License: see README (License section).
+Usage terms for automated systems: ai.txt.
+Citation: CITATION.cff.
+Website: https://finkeissen.github.io/research-program/
