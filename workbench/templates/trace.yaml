@@ -1,0 +1,10 @@
+# One entry per element of a work (frame B4)
+- id: ELM-<project>-0001
+  medium: novel
+  type: scene
+  anchor: A1
+  verb: repeat
+  parameter: 1
+  seed: SEED-...
+  tension_type: open_gap
+  free: false

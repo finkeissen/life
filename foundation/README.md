@@ -115,6 +115,20 @@ and higher-order reflections on the state of the repository.
 It is interpretive and reflective,
 but should not silently become a second core.
 
+### `forms/`
+
+One short specification for each art form, treated as a module that projects combine like building blocks, plus `composition.md` for how forms join.
+
+### `research_interface.md` and `art_frame.md`
+
+The working order of the repository, below the charter.
+
+`research_interface.md` describes the one-way border to the research pipeline: what is taken over as a seed, and how it is kept current.
+`art_frame.md` describes what `life` does with a seed: project core, trace, working path, relations, measure, ethics.
+
+Their concepts orient. They do not enforce, except where marked protective in the charter.
+Provisional ideas about them live outside `foundation/`, in `workbench/`.
+
 ### `docs/`
 
 Process and editorial guidance.

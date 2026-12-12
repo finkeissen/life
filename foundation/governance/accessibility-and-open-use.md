@@ -35,3 +35,8 @@ They remain connected only by:
 - acknowledgment of reduction  
 
 ---
+
+What is public, and under which licence, is set in
+`publication-and-licensing.md`.
+
+---

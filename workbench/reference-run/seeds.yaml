@@ -1,0 +1,36 @@
+# Seed cards for the reference run (draft). Format: foundation/research_interface.md B2.
+- seed_id: SEED-H002-01
+  seed_version: 1
+  supersedes: null
+  source_outdated: false
+  source_missing: false
+  pipeline_ref: [{repo: 4_hypotheses_falsifiable, id: H002, version: "1.0", commit: 8200dbe, hash: "sha1:c508f5aaf86efc7fc0b9e3cbe81f0f22f21df9e0 (statement.md)"}]
+  pipeline_state: active
+  epistemic_marker: H
+  tension_type: authority_creep
+  irreversible: false
+  problem_binding: "Can implicit role collision lead to structural authority transfer without explicit rule mutation?"
+  level_7: 5
+  gap_type: mind_mind
+  invariants_touched: [2, 7]
+  forbidden_readings: [hypothesis_as_evidence, villain_who_seizes_power]
+  blind_spot_declared: "Says nothing about what a role feels like from inside, or about persons."
+  consent_risk: none
+- seed_id: SEED-H005-01
+  seed_version: 1
+  supersedes: null
+  source_outdated: false
+  source_missing: false
+  pipeline_ref: [{repo: 4_hypotheses_falsifiable, id: H005, version: "1.0", commit: 8200dbe, hash: "sha1:3171d8c5b51f22808645e250d2c510d8fb3bfa5f (statement.md)"}]
+  pipeline_state: active
+  epistemic_marker: H
+  tension_type: held_assumption
+  irreversible: false
+  problem_binding: "If breadth from model knowledge saturates, novelty must come from outside. Does it? (not yet measured)"
+  level_7: 4
+  gap_type: world_mind
+  invariants_touched: [3, 6]
+  held_assumption: "The outside will bring what the inside lacks."
+  forbidden_readings: [hypothesis_as_evidence, unmarked_redemption]
+  blind_spot_declared: "The hypothesis is not measured; it carries no result."
+  consent_risk: none

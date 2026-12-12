@@ -1,5 +1,8 @@
 # LIFE Art Framework
 
+> **Finkeissen Research Program — Application: LIFE Art Framework.** Framework for observing the self-reflecting pipeline: life under constraint, irreversible decisions, structural failure.  
+> Start here: [finkeissen/finkeissen](https://github.com/finkeissen/finkeissen) · Previous: [accountability](https://github.com/finkeissen/accountability)
+
 Human life unfolds under constraint.
 
 Perception is limited.  
@@ -27,6 +30,18 @@ or explain life away.
 
 It attempts to make structural conditions legible
 without dissolving their difficulty.
+
+---
+
+## How the Repository Is Organised
+
+- `foundation/` holds the structural basis, including the [charter](foundation/governance/charter.md), the [research interface](foundation/research_interface.md) and the [art frame](foundation/art_frame.md).
+- `projects/` holds projections.
+- `workbench/` holds non-binding working material: hypotheses, templates, reference runs. Its `private/` part is never published.
+
+Knowledge flows one way: from the research pipeline into `life`. The pipeline does not know `life`.
+
+What is public, and under which licence, is set in [`publication-and-licensing.md`](foundation/governance/publication-and-licensing.md). Artists are invited to build alongside this architecture. The author decides what is released.
 
 ---
 
@@ -364,7 +379,7 @@ They expose it under reduction.
 
 At present, the most explicit project space is:
 
-- `projects/BEING/`
+- `projects/being/`
 
 `BEING` should be understood as a projection space,
 not merely as a genre container
@@ -789,7 +804,7 @@ A useful initial sequence is:
 1. `foundation/README.md`
 2. `foundation/core/README.md`
 3. `projects/README.md`
-4. `projects/BEING/README.md`
+4. `projects/being/README.md`
 
 From there,
 deeper files can be followed

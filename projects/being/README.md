@@ -297,3 +297,39 @@ The project deliberately refuses to close this ambiguity.
 
 The recurrence is not proof of rebirth.
 It is the exposure of recurring responsibility under altered form.
+
+## Relation to the investigation projects
+
+While the projects `mysticism`, `spirituality` and `religions` primarily map and examine **existing viewpoints** (what has already been thought, practiced and articulated in these domains),  
+
+**BEING** operates differently:
+
+It does not primarily survey or catalogue existing perspectives.  
+Instead, it conducts a sharp, structural investigation into **how human beings actually see reality and how they treat one another** under the invariants of life.
+
+BEING therefore works through a deliberate, one-sided projection: it intensifies recurrence without redemption, non-delegable responsibility, and irreversible exposure in order to make visible the structural patterns in human perception, interaction, conflict and failure — independent of whatever mystical, spiritual or religious frameworks people may invoke.
+
+This is not a comparative survey.  
+It is a concentrated structural analysis of the lived grammar of reality-perception and mutual conduct.
+
+
+## Investigation of tenacious false assumptions and resulting conflicts
+
+A central line of inquiry within BEING is the structural phenomenon in which individuals, groups and institutions **persist in false or inadequately grounded assumptions** despite available counter-evidence, internal tension or harmful consequences.
+
+This persistence is not treated primarily as moral failure or intellectual deficiency, but as a structural pattern:
+
+- local coherence constructed upon globally inadequate premises
+- refusal to carry the developmental cost of revising core assumptions
+- recurrence of the same unresolved assumptions in altered personal, institutional or symbolic form
+- systematic escalation into conflict when multiple locally coherent but incompatible assumption-sets collide
+
+The project examines how such tenacious assumptions stabilize, propagate and reproduce collapse — without requiring malice, bad faith or overt aggression on any side.
+
+This investigation remains strictly within the declared reduction of BEING: it sharpens exposure of recurrence without redemption and does not offer techniques for resolution, collective maturation or moral relief. It only makes the structural mechanism more legible.
+
+## Sub-projection: assumption-persistence
+
+Within BEING, the sub-projection `assumption-persistence` investigates how tenacious false assumptions are maintained and how they systematically generate conflict — fully under the same reduction (recurrence without redemption, exposure without resolution).
+
+

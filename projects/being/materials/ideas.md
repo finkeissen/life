@@ -1,8 +1,13 @@
+Tenor: erkennen und staunen wie schwach die Menschen sind
+
 1. Szene - verschiedene Rückblenden mit Stimme auf dem Off:
 "Kein Wort, das du je gehört hast, ist wahr.
 Kein Wort, das du je gelesen hast, ist wahr.
 Kein Wort, das je gesagt wurde, ist wahr.
-Deshalb habe ich mich auf den Weg, die Wahrheit zu finden.
+
+Tauchen wir also alle ein in die Unwahrheit. Mal schauen, wer daraus später wieder auftaucht.
+
+(Deshalb habe ich mich auf den Weg, die Wahrheit zu finden.)
 Und dies ist sie - jedenfalls: meine.“" 
 Und dann mein Gesicht in Vollformat.
 

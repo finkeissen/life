@@ -48,6 +48,12 @@ Different projections may emphasize different aspects of the architecture.
 
 ---
 
+# Art Forms
+
+Specifications for single forms and for combining them: `../foundation/forms/`.
+
+---
+
 # Working Rule
 
 Structural alignment should remain visible, but never forced.

@@ -1,0 +1,12 @@
+# Trace for the matrix (dry run). Fields as in frame B4, plus order fields (H-18).
+# read_order: sequence in which the reader meets the element. cause_order: sequence of cause.
+- {id: ELM-being-0001, medium: novel, type: chapter, anchor: A1, verb: mark, parameter: 1, seed: null, tension_type: open_gap, free: true, read_order: 1, cause_order: 1}
+- {id: ELM-being-0002, medium: novel, type: chapter, anchor: A2, verb: repeat, parameter: 6, seed: SEED-H005-01, tension_type: held_assumption, free: false, read_order: 2, cause_order: 2}
+- {id: ELM-being-0003, medium: novel, type: chapter, anchor: A3, verb: repeat, parameter: 2, seed: SEED-H002-01, tension_type: authority_creep, free: false, read_order: 3, cause_order: 3}
+- {id: ELM-being-0004, medium: novel, type: chapter, anchor: A4, verb: repeat, parameter: 6, seed: SEED-H005-01, tension_type: held_assumption, free: false, read_order: 4, cause_order: 4}
+- {id: ELM-being-0005, medium: novel, type: chapter, anchor: A5, verb: break, parameter: 3, seed: SEED-H005-01, tension_type: held_assumption, free: false, read_order: 5, cause_order: 5, rereads: ELM-being-0002, direction: B}
+- {id: ELM-being-0006, medium: novel, type: chapter, anchor: A6, verb: break, parameter: 4, seed: SEED-H005-01, tension_type: held_assumption, free: false, read_order: 6, cause_order: 6}
+- {id: ELM-being-0007, medium: novel, type: chapter, anchor: A7, verb: mark, parameter: 5, seed: null, tension_type: blind_spot, free: true, read_order: 7, cause_order: 7}
+- {id: ELM-being-0101, medium: libretto, type: scene, anchor: A3, verb: repeat, parameter: 2, seed: SEED-H002-01, tension_type: authority_creep, free: false, read_order: 3, cause_order: 3}
+- {id: ELM-being-0102, medium: libretto, type: scene, anchor: A5, verb: break, parameter: 3, seed: SEED-H005-01, tension_type: held_assumption, free: false, read_order: 5, cause_order: 5, rereads: ELM-being-0101, direction: B}
+- {id: ELM-being-0103, medium: libretto, type: scene, anchor: A7, verb: mark, parameter: 5, seed: null, tension_type: blind_spot, free: true, read_order: 7, cause_order: 7}

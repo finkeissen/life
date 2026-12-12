@@ -8,8 +8,8 @@ licence overview applies:
 https://github.com/finkeissen/finkeissen/blob/main/LICENSING.md
 
 Licensing in this repository is CC BY-SA 4.0 at the root; artistic
-content under projects/BEING/ is licensed separately under CC BY-SA 4.0
-(see projects/BEING/LICENSE).
+content under projects/being/ is licensed separately under CC BY-SA 4.0
+(see projects/being/LICENSE).
 
 Tiers:
 - Software (`mms`; `matrix` folder `2_engine/`) → AGPL-3.0
@@ -24,3 +24,12 @@ Tiers:
 
 Local experimental runs and unreleased evidence remain private
 until deliberately published under the licence of the target repository.
+
+Layers of this repository (draft, see
+foundation/governance/publication-and-licensing.md):
+- foundation/ and workbench/ (except private/) → CC BY-SA 4.0;
+  code in workbench/scripts/ → AGPL-3.0
+- projects/<name>/ project sheets → CC BY-SA 4.0
+- finished works in projects/ → licence set per work in the work's own
+  LICENSE; unreleased works are not part of this repository
+- workbench/private/ → not published

@@ -9,7 +9,7 @@ It marks directions of structural pressure.
 
 ## Possible next steps
 
-- instantiate a single reference project
+- instantiate a single reference project (see `workbench/reference-run/PLAN.md`)
 - test avatar-based projection
 - explore conflict without moral resolution
 - project development without narrative arc

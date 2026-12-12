@@ -10,3 +10,5 @@ Steps:
 4. Build projects or applications
 
 The protocol prevents drift between theory and application.
+
+For the extended working path (seed, project core, matrix, media, trace) see `../art_frame.md`. For the border to the research pipeline see `../research_interface.md`. Both sit below `charter.md`.

@@ -1,0 +1,21 @@
+# Draft project sheet (public part, no persons). Provisional, see RUN-1.md.
+project_id: PRJ-being
+origin: {type: personal, date: 2026-11-29, note: "private occasion kept in workbench/private/"}
+seeds: [SEED-H002-01, SEED-H005-01]
+profile: life
+function: "Epistemology projected onto a life: knowing as process, and the emotional reflection of the pipeline's intellectual reflection."
+reduction_sentence: "This work is blind to the inner life of any single role and precisely because of that able to bring the slow migration of unclaimed responsibility into sharp relief."   # provisional, to be rewritten by the author
+forms: [novel, libretto, music, performance, opera]
+composition:
+  - {kind: sibling_cycle, form: novel, count: "1-5", note: "open: one timeline across books (H-13)"}
+  - {kind: composite, name: opera, parts: [libretto, music, performance]}
+  - {kind: open, note: "more forms later"}
+connecting_line:
+  what: "a dramaturgical line between lives or times; its nature is deliberately left open"
+  nature_readings: [reincarnation, flashback, ancestors]   # none confirmed; ambiguity is declared (M)
+  direction: open            # forward only | partly backward | resonance (jumps by structural resonance)
+  declared_blindness: "the work does not say what the line is"
+receiver: open
+expectation_profile: open
+consent_risk: "autobiographical; real persons possible; see charter G13/G14"
+release_stage: 0

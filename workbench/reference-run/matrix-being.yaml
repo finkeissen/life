@@ -1,0 +1,302 @@
+# Machine view of matrix-being.md. Schema: workbench/matrix-spec.md. Dry run, placeholder figures, no real persons.
+matrix:
+  project: PRJ-being
+  version: 2
+  coverage:
+    levels:
+    - 4
+    - 5
+    seeds:
+    - SEED-H002-01
+    - SEED-H005-01
+    left_out:
+    - H003 (shared categories)
+    - H004 (saturation)
+    - levels 1-3, 6, 7 as carriers
+    - candidate seeds S-03, S-08, S-09
+  anchors:
+  - A1 problem
+  - A2 claim
+  - A3 gate
+  - A4 hypothesis
+  - A5 answer
+  - A6 price
+  - A7 audit
+  voices:
+  - id: V1
+    role_from: author
+    assumption: If I write it carefully, it holds.
+    fit_gap: certainty without standing
+    real_person: false
+  - id: V2
+    role_from: gateway
+    assumption: I only apply the rule.
+    fit_gap: enforces what it does not understand
+    real_person: false
+  - id: V3
+    role_from: archivist
+    assumption: Keeping is not accepting.
+    fit_gap: holds what it cannot admit
+    real_person: false
+  canvases:
+  - kind: person
+    note: a life span, author to fill
+  - kind: epoch
+    note: placeholder, period open
+  - kind: pipeline
+    note: structure of the research itself
+  channels:
+  - text
+  - sound
+  - body
+  line:
+    nature: open
+    default_direction: F
+  cells:
+  - id: C-A1-V1
+    anchor: A1
+    voice: V1
+    situation: a gap that cannot be seen fully
+    movement: 1
+    canvas:
+      kind: person
+    seed: null
+    tension_type: open_gap
+    verb: mark
+    dose: low
+    marker: M
+    links: []
+    free: true
+    omitted_alternative: a named cause
+  - id: C-A1-V3
+    anchor: A1
+    voice: V3
+    situation: notes the gap and says nothing
+    movement: 1
+    canvas:
+      kind: epoch
+    seed: null
+    tension_type: open_gap
+    verb: mark
+    dose: low
+    marker: M
+    links: []
+    free: true
+    omitted_alternative: a comment
+  - id: C-A2-V1
+    anchor: A2
+    voice: V1
+    situation: holds a claim to be so
+    movement: 1
+    canvas:
+      kind: person
+    seed: SEED-H005-01
+    tension_type: held_assumption
+    verb: repeat
+    dose: low
+    marker: H
+    links: []
+    free: false
+    omitted_alternative: doubt at once
+  - id: C-A2-V2
+    anchor: A2
+    voice: V2
+    situation: sets a first rule
+    movement: 1
+    canvas:
+      kind: epoch
+    seed: SEED-H002-01
+    tension_type: authority_creep
+    verb: repeat
+    dose: low
+    marker: H
+    links: []
+    free: false
+    omitted_alternative: a reason for the rule
+  - id: C-A3-V1
+    anchor: A3
+    voice: V1
+    situation: carries the claim across a border
+    movement: 3
+    canvas:
+      kind: person
+    seed: SEED-H002-01
+    tension_type: authority_creep
+    verb: repeat
+    dose: low
+    marker: H
+    links: []
+    free: false
+    omitted_alternative: a verdict
+  - id: C-A3-V2
+    anchor: A3
+    voice: V2
+    situation: applies the rule where it does not fit; reach grows by a step
+    movement: 3
+    canvas:
+      kind: epoch
+    seed: SEED-H002-01
+    tension_type: authority_creep
+    verb: repeat
+    dose: mid
+    marker: H
+    links:
+    - to: C-A4-V2
+      direction: F
+      kind: causes
+    free: false
+    omitted_alternative: a villain
+  - id: C-A4-V1
+    anchor: A4
+    voice: V1
+    situation: claim made testable; assumption grows firmer
+    movement: 3
+    canvas:
+      kind: person
+    seed: SEED-H005-01
+    tension_type: held_assumption
+    verb: repeat
+    dose: mid
+    marker: H
+    links: []
+    free: false
+    omitted_alternative: a lesson
+  - id: C-A4-V2
+    anchor: A4
+    voice: V2
+    situation: rule covers what no one assigned to it
+    movement: 3
+    canvas:
+      kind: epoch
+    seed: SEED-H002-01
+    tension_type: authority_creep
+    verb: repeat
+    dose: mid
+    marker: H
+    links:
+    - to: C-A2-V1
+      direction: R
+      kind: echoes
+    free: false
+    omitted_alternative: an explanation
+  - id: C-A4-V3
+    anchor: A4
+    voice: V3
+    situation: keeps both, admits neither
+    movement: 3
+    canvas:
+      kind: pipeline
+    seed: null
+    tension_type: open_gap
+    verb: repeat
+    dose: low
+    marker: M
+    links: []
+    free: true
+    omitted_alternative: a judgement
+  - id: C-A5-V1
+    anchor: A5
+    voice: V1
+    situation: the world does not answer as expected
+    movement: 4
+    canvas:
+      kind: person
+    seed: SEED-H005-01
+    tension_type: held_assumption
+    verb: break
+    dose: high
+    marker: H
+    links:
+    - to: C-A2-V1
+      direction: B
+      kind: rereads
+    free: false
+    omitted_alternative: a rescue
+  - id: C-A5-V2
+    anchor: A5
+    voice: V2
+    situation: enforces, cannot interpret
+    movement: 4
+    canvas:
+      kind: epoch
+    seed: SEED-H002-01
+    tension_type: authority_creep
+    verb: break
+    dose: mid
+    marker: H
+    links: []
+    free: false
+    omitted_alternative: a reform
+  - id: C-A6-V1
+    anchor: A6
+    voice: V1
+    situation: pays for the held assumption, no relief
+    movement: 5
+    canvas:
+      kind: person
+    seed: SEED-H005-01
+    tension_type: held_assumption
+    verb: break
+    dose: mid
+    marker: H
+    links: []
+    free: false
+    omitted_alternative: relief
+  - id: C-A6-V2
+    anchor: A6
+    voice: V2
+    situation: authority is now taken for granted
+    movement: 5
+    canvas:
+      kind: epoch
+    seed: SEED-H002-01
+    tension_type: authority_creep
+    verb: mark
+    dose: low
+    marker: H
+    links: []
+    free: false
+    omitted_alternative: a revolt
+  - id: C-A7-V1
+    anchor: A7
+    voice: V1
+    situation: reads back, no redemption
+    movement: 6
+    canvas:
+      kind: pipeline
+    seed: null
+    tension_type: blind_spot
+    verb: mark
+    dose: low
+    marker: M
+    links: []
+    free: true
+    omitted_alternative: redemption
+  - id: C-A7-V3
+    anchor: A7
+    voice: V3
+    situation: the record stays, unread
+    movement: 6
+    canvas:
+      kind: pipeline
+    seed: null
+    tension_type: blind_spot
+    verb: mark
+    dose: low
+    marker: M
+    links: []
+    free: true
+    omitted_alternative: a reader
+  empty_cells:
+  - cell: C-A2-V3
+    reason: the voice does not speak
+  - cell: C-A3-V3
+    reason: the voice does not speak
+  - cell: C-A5-V3
+    reason: the voice does not speak
+  - cell: C-A6-V3
+    reason: the voice does not speak
+  - cell: C-A1-V2
+    reason: the voice does not speak
+  - cell: C-A7-V2
+    reason: the voice does not speak
